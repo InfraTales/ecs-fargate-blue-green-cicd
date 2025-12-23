@@ -1,0 +1,97 @@
+# InfraTales Open Source License
+## Version 1.0, 2024
+
+Copyright (c) 2024 Rahul Ladumor / InfraTales
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+## Attribution Requirements
+
+1. **Mandatory Attribution**: The above copyright notice and this permission notice
+   shall be included in all copies or substantial portions of the Software.
+
+2. **Creator Attribution**: Any use, distribution, or derivative work must include
+   the following attribution:
+
+   "Originally created by Rahul Ladumor / InfraTales"
+
+   With a link to:
+   - GitHub: https://github.com/InfraTales
+   - Website: https://infratales.com
+
+3. **Branding Preservation**: You may not remove, alter, or obscure:
+   - InfraTales branding
+   - Author attribution
+   - Repository links
+   - Copyright notices
+
+4. **Derivative Works**: Forks and modifications must:
+   - Clearly state they are derived from InfraTales work
+   - Link to the original repository
+   - Maintain visible attribution in documentation
+   - Include this notice: "Based on InfraTales by Rahul Ladumor"
+
+5. **Commercial Use**: Permitted if:
+   - All attribution requirements are met
+   - The work is not presented as original
+   - InfraTales and Rahul Ladumor are credited
+
+## Prohibited Actions
+
+You may NOT:
+- Remove or alter attribution to InfraTales or Rahul Ladumor
+- Claim original authorship of InfraTales work
+- Remove this license file from distributions
+- Remove watermarks, signatures, or author comments from code
+- Imply endorsement by InfraTales without written permission
+- Use the "InfraTales" trademark without permission
+- Distribute without this license attached
+
+## Trademark Notice
+
+"InfraTales" is a trademark of Rahul Ladumor. Use of this trademark is subject
+to separate trademark guidelines. Derivative works may not use the "InfraTales"
+name without written permission.
+
+## Enforcement
+
+Violations of these terms will result in:
+- Immediate termination of license
+- DMCA takedown requests
+- Legal action if necessary
+- Public disclosure of violation
+
+To report violations: legal@infratales.com
+
+## Disclaimer
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+**Why This License?**
+
+InfraTales is built on principles of knowledge sharing and practical engineering.
+We share our work freely, but we also believe in giving credit where it's due.
+This license ensures that:
+
+1. Work remains open and accessible
+2. Original creators receive recognition
+3. The community knows the source of reliable infrastructure patterns
+4. Trust and authenticity are maintained
+
+If you appreciate this work, star the repository, share it, and most importantly:
+learn from it, improve it, and share your learnings with others.
+
+— Rahul Ladumor, Founder of InfraTales

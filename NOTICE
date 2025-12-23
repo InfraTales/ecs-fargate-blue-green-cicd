@@ -1,0 +1,67 @@
+# LEGAL NOTICE
+
+## InfraTales™ - ECS Fargate Blue-Green CI/CD Pipeline
+
+Copyright (c) 2024 Rahul Ladumor
+
+## Intellectual Property Notice
+
+This project is part of the InfraTales collection of infrastructure patterns
+and implementations.
+
+All source code, documentation, diagrams, and associated materials in this
+repository are protected by copyright law and are the intellectual property of
+Rahul Ladumor.
+
+## Attribution Requirements
+
+Anyone using, distributing, or creating derivative works from this repository
+MUST:
+
+1. Maintain this NOTICE file in all distributions
+2. Preserve all copyright headers in source code
+3. Provide clear attribution to InfraTales and Rahul Ladumor
+4. Link to the original repository
+5. Not remove or alter any InfraTales branding or signatures
+
+Proper attribution example:
+
+```
+Based on InfraTales ECS Fargate Blue-Green CI/CD Pipeline
+Originally created by Rahul Ladumor
+Repository: https://github.com/InfraTales/ecs-fargate-blue-green-cicd
+Website: https://infratales.com
+```
+
+## Trademark Notice
+
+"InfraTales" and "InfraTales™" are trademarks of Rahul Ladumor.
+
+The InfraTales name, logo, and tagline "Real engineering stories. Real AWS.
+Real failures." are protected marks and may not be used without permission.
+
+## Authenticity Verification
+
+To verify this is an authentic InfraTales project:
+
+- **GitHub Organization**: https://github.com/InfraTales
+- **Author Profile**: https://github.com/rahulladumor
+- **Official Website**: https://infratales.com
+
+## Contact
+
+For intellectual property concerns, licensing questions, or permission requests:
+
+- Email: rahul.ladumor@infratales.com
+- Legal: legal@infratales.com
+- Website: https://infratales.com/contact
+
+## Third-Party Notices
+
+This project uses AWS CDK and other open-source components. See package.json
+and individual files for their respective licenses and attributions.
+
+---
+
+Last Updated: December 2024
+Version: 1.0.0
